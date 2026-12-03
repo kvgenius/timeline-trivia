@@ -10,14 +10,14 @@ original project for the platform this was built on.
 
 ## Standards
 
-This repo is a [gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards)
+This repo is a [kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards)
 consumer — theming, licensing, CI, and repo conventions follow that shared
 standard rather than being defined locally here. See that repo (and this
 one's entry in its `REPO_SCOPE.md`) for the full rules.
 
 ## Deployment
 
-Deployment is managed by [gameshell-deploy](https://github.com/gerp93/gameshell-deploy).
+Deployment is managed by [gameshell-deploy](https://github.com/kvgenius/gameshell-deploy).
 Configuration and database backups live in that repo under `games/timeline-trivia/`.
 See the gameshell-deploy README for setup and usage.
 
