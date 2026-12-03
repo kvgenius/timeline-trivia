@@ -6,8 +6,8 @@ that changes match the existing codebase. Match the surrounding code; do not
 introduce new styles, formatters, or abstractions.
 
 This repo shares its platform and style with
-[card-judge](https://github.com/gerp93/card-judge) — both consume
-[`gameshell-framework`](https://github.com/gerp93/gameshell-framework) and
+[card-judge](https://github.com/kvgenius/card-judge) — both consume
+[`gameshell-framework`](https://github.com/kvgenius/gameshell-framework) and
 read as one author's codebase. When in doubt, check how card-judge does the
 same thing.
 

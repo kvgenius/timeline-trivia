@@ -1,4 +1,4 @@
-# Build+vet gate — logic lives in gerp93/KVG_Standards' ci-go.yml, shared
+# Build+vet gate — logic lives in kvgenius/KVG_Standards' ci-go.yml, shared
 # with gameshell-framework and card-judge.
 
 name: CI
@@ -11,6 +11,6 @@ on:
 
 jobs:
   ci:
-    uses: gerp93/KVG_Standards/.github/workflows/ci-go.yml@main
+    uses: kvgenius/KVG_Standards/.github/workflows/ci-go.yml@main
     with:
       working_directory: src
